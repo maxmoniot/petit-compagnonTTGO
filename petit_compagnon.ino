@@ -31,8 +31,8 @@
 #define SLEEP_PIN 13
 #define ADC_PIN 34  // Pin batterie TTGO T-Display
 
-#define WIFI_SSID "Maison"
-#define WIFI_PASSWORD "jemeconnecteauwifi"
+#define WIFI_SSID "VOTRE_SSID_ICI"
+#define WIFI_PASSWORD "VOTRE_MOT_DE_PASSE_ICI"
 
 // Serveur NTP
 #define NTP_SERVER "pool.ntp.org"
